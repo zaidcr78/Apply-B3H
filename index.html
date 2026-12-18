@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>انضم إلى B3H | طلب تقديم</title>
+<meta name="description" content="قدّم طلب انضمام إلى كلان B3H في Delta Force.">
+<meta name="theme-color" content="#08080b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Changa:wght@500;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08080b;--pn:#111116;--in:#0b0b0f;--ln:#262630;--tx:#ececf1;--mu:#8d8d9c;--e1:#ff4d2e;--e2:#ff9a1f}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+html{overflow-x:hidden}
+body{font-family:Tajawal,sans-serif;color:var(--tx);line-height:1.7;background-color:var(--bg);
+background-image:radial-gradient(700px 380px at 50% -40px,rgba(255,77,46,.2),transparent),radial-gradient(rgba(255,255,255,.055) 1px,transparent 1px);
+background-size:auto,22px 22px;background-repeat:no-repeat,repeat;overflow-x:hidden;overflow-x:clip}
+h1,h2,legend,label.t,.wm,.go,.n,.code,.ink,.tiles b,#cnt{font-family:Changa,Tajawal,sans-serif}
+.ink,.hero h1 span,.code{background:linear-gradient(90deg,var(--e1),var(--e2));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.ink{font-weight:800;letter-spacing:.1em}
+
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 5%;max-width:900px;margin:auto}
+.wm{font-size:1.5rem;font-weight:800;letter-spacing:.12em}
+.by{color:var(--mu);font-size:.9rem}
+
+.hero{position:relative;text-align:center;max-width:760px;margin:auto;padding:46px 20px 26px;overflow:hidden}
+.hero::before{content:"B3H";position:absolute;inset:0;z-index:-1;display:grid;place-items:center;font:800 clamp(10rem,46vw,21rem)/1 Changa,sans-serif;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.06);letter-spacing:.04em}
+.live{display:inline-flex;align-items:center;gap:9px;padding:5px 16px;border:1px solid var(--ln);border-radius:99px;font-size:.85rem;color:var(--mu);background:rgba(17,17,22,.8)}
+.live i{width:8px;height:8px;border-radius:50%;background:#35e08a;animation:p 1.6s ease-in-out infinite}
+@keyframes p{50%{opacity:.25}}
+h1{font-size:clamp(2.3rem,8.5vw,4.2rem);font-weight:800;line-height:1.15;margin-top:20px}
+h1 span{display:block;font-size:1.55em;letter-spacing:.08em}
+.lead{color:var(--mu);margin:14px auto 0;max-width:520px}
+.flow{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:26px}
+.flow li{padding:8px 16px;border:1px solid var(--ln);border-radius:10px;background:rgba(17,17,22,.8);font-size:.92rem}
+.flow b{color:var(--e2);font-family:Changa,sans-serif;margin-inline-end:8px}
+
+.dossier{position:relative;max-width:760px;margin:22px auto 60px;padding:0 24px 24px;background:var(--pn);border:1px solid var(--ln);border-radius:18px;overflow:hidden}
+.dossier::before{content:"";display:block;height:3px;margin:0 -24px 22px;background:linear-gradient(90deg,var(--e1),var(--e2))}
+@media(max-width:800px){.dossier{margin-inline:14px}}
+.bar{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+#cnt{color:var(--mu);font-size:.95rem;min-width:46px;direction:ltr;unicode-bidi:isolate;text-align:right}
+.track{flex:1;height:4px;background:var(--ln);border-radius:4px;overflow:hidden}
+#fill{display:block;height:100%;transform:scaleX(0);transform-origin:right;transition:transform .4s;background:linear-gradient(90deg,var(--e1),var(--e2))}
+
+.q{position:relative;display:block;border:0;border-top:1px solid var(--ln);padding:22px 0;min-width:0}
+.bar+.q{border-top:0}
+.n{position:absolute;top:12px;left:0;font-size:2.4rem;font-weight:800;color:rgba(255,255,255,.06);pointer-events:none}
+.q>label,.q legend{display:block;width:100%;padding:0;margin-bottom:12px;font-size:1.15rem;font-weight:700;font-family:Changa,Tajawal,sans-serif}
+.q.err>label,.q.err legend{color:#ff7a6b}
+input[type=text],textarea{width:100%;padding:14px 16px;background:var(--in);border:1px solid var(--ln);border-radius:12px;color:var(--tx);font:inherit;transition:border-color .2s,box-shadow .2s;resize:vertical}
+input::placeholder,textarea::placeholder{color:#5d5d6b}
+input[type=text]:focus,textarea:focus{outline:0;border-color:var(--e1);box-shadow:0 0 0 3px rgba(255,77,46,.18)}
+
+.tiles{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
+.tiles.four{grid-template-columns:repeat(4,1fr)}
+.tiles label{position:relative;display:block;cursor:pointer}
+.tiles input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.tiles span{display:grid;place-items:center;gap:0;padding:14px 6px;border:1px solid var(--ln);border-radius:12px;background:var(--in);color:var(--mu);font-size:.8rem;transition:border-color .2s,background .2s,color .2s}
+.tiles b{font-size:1.7rem;font-weight:800;line-height:1.2;color:var(--tx)}
+.tiles input:checked+span{border-color:var(--e1);background:linear-gradient(160deg,rgba(255,77,46,.18),rgba(255,154,31,.05));color:var(--tx);box-shadow:inset 0 0 0 1px var(--e1)}
+.tiles input:focus-visible+span{outline:2px solid var(--e2);outline-offset:2px}
+.yn span{grid-auto-flow:column;justify-content:start;gap:12px;padding:16px 18px;font-size:1rem;font-weight:700;color:var(--tx)}
+.yn span::before{content:"";width:18px;height:18px;border-radius:50%;border:2px solid #4a4a58;transition:border-color .2s,background .2s}
+.yn input:checked+span::before{border-color:var(--e1);background:radial-gradient(var(--e1) 42%,transparent 48%)}
+.reveal{display:none;margin-top:12px}.reveal.on{display:block}
+
+.hp{position:absolute;width:0;height:0;padding:0;border:0;opacity:0;pointer-events:none}
+.go{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;margin-top:8px;padding:16px;border:0;border-radius:14px;cursor:pointer;font-size:1.15rem;font-weight:700;color:#1b0a04;background:linear-gradient(90deg,var(--e1),var(--e2));transition:filter .2s,transform .2s}
+.go:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.go:disabled{opacity:.55;cursor:wait;transform:none}
+#msg{min-height:1.6em;margin-top:10px;text-align:center;color:#ff7a6b;font-size:.92rem}
+
+.doneBox{text-align:center;padding-bottom:34px}
+.kick{color:var(--e2);font-family:Changa,sans-serif;letter-spacing:.06em}
+.doneBox h2{font-size:1.9rem;font-weight:800;margin:4px 0 10px}
+.code{display:inline-block;font-size:2.2rem;font-weight:800;letter-spacing:.14em;margin:4px 0}
+#out{margin:14px 0;padding:14px;background:var(--in);border:1px solid var(--ln);border-radius:12px;text-align:right;white-space:pre-wrap;font:inherit;font-size:.9rem;color:var(--tx)}
+.ghost{padding:10px 26px;border:1px solid var(--e1);border-radius:12px;background:none;color:var(--tx);font:700 1rem Changa,sans-serif;cursor:pointer}
+
+footer{text-align:center;padding:28px 20px 40px;color:var(--mu);border-top:1px solid var(--ln);font-size:.92rem}
+.cr{display:flex;justify-content:center;align-items:center;gap:10px}
+.av{display:inline-flex;padding:2px;border-radius:50%;background:linear-gradient(135deg,var(--e1),var(--e2));transition:transform .2s}
+.av:not([href]){cursor:default}
+.av[href]:hover{transform:scale(1.12)}
+.av img{width:30px;height:30px;border-radius:50%;display:block;object-fit:cover;background:#000}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><b class="wm">B3H</b><span class="by">تصميم <b class="ink">INFR</b></span></header>
+
+<main>
+  <section class="hero">
+    <span class="live"><i></i>باب التقديم مفتوح</span>
+    <h1>انضم إلى <span>B3H</span></h1>
+    <p class="lead">أجب عن الأسئلة، يراجع المشرفون طلبك ثم يختبرونك في ديسكورد.</p>
+    <ol class="flow"><li><b>01</b>عبّئ الطلب</li><li><b>02</b>مراجعة المشرفين</li><li><b>03</b>اختبار في ديسكورد</li></ol>
+  </section>
+
+  <form id="f" class="dossier" novalidate>
+    <div class="bar"><span id="cnt">0 / 6</span><div class="track"><i id="fill"></i></div></div>
+
+    <div class="q"><span class="n">01</span>
+      <label for="name">اسمك باللعبة</label>
+      <input id="name" name="name" type="text" maxlength="40" autocomplete="off" placeholder="الاسم كما يظهر داخل اللعبة">
+    </div>
+
+    <div class="q"><span class="n">02</span>
+      <label for="fav">شخصيتك المفضلة داخل اللعبة</label>
+      <input id="fav" name="fav" type="text" maxlength="40" autocomplete="off" placeholder="اسم الشخصية">
+    </div>
+
+    <fieldset class="q"><span class="n">03</span><legend>كم فريم تلعب؟</legend>
+      <div class="tiles four">
+        <label><input type="radio" name="fps" value="30"><span><b>30</b>FPS</span></label>
+        <label><input type="radio" name="fps" value="60"><span><b>60</b>FPS</span></label>
+        <label><input type="radio" name="fps" value="90"><span><b>90</b>FPS</span></label>
+        <label><input type="radio" name="fps" value="120"><span><b>120</b>FPS</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="q"><span class="n">04</span><legend>هل كنت في كلان من قبل؟</legend>
+      <div class="tiles yn">
+        <label><input type="radio" name="prevclan" value="نعم"><span>نعم</span></label>
+        <label><input type="radio" name="prevclan" value="لا"><span>لا</span></label>
+      </div>
+      <div class="reveal" id="prevbox"><textarea name="prevtxt" rows="2" maxlength="200" placeholder="اسم الكلان السابق وسبب خروجك (اختياري)"></textarea></div>
+    </fieldset>
+
+    <fieldset class="q"><span class="n">05</span><legend>جاهز للاختبار من مشرفي الكلان في ديسكورد؟</legend>
+      <div class="tiles yn">
+        <label><input type="radio" name="ready" value="نعم، جاهز"><span>نعم، جاهز</span></label>
+        <label><input type="radio" name="ready" value="ليس الآن"><span>ليس الآن</span></label>
+      </div>
+    </fieldset>
+
+    <div class="q"><span class="n">06</span>
+      <label for="discord">معرّفك في ديسكورد</label>
+      <input id="discord" name="discord" type="text" maxlength="40" autocomplete="off" placeholder="ليتواصل معك المشرفون">
+    </div>
+
+    <input class="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="go" type="submit"><span>إرسال الطلب</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+    <p id="msg" role="alert"></p>
+  </form>
+
+  <section id="done" class="dossier doneBox" hidden>
+    <p class="kick">تم الاستلام</p>
+    <h2>وصل طلبك إلى المشرفين</h2>
+    <b id="code" class="code"></b>
+    <p class="lead">احتفظ برقم الطلب، وسيتواصل معك أحد المشرفين في ديسكورد للاختبار.</p>
+    <div id="fallback" hidden>
+      <p class="lead">انسخ طلبك وأرسله إلى مشرف الكلان في ديسكورد:</p>
+      <pre id="out"></pre>
+      <button id="copy" class="ghost" type="button">نسخ الطلب</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 كلان B3H · جميع الحقوق محفوظة</p>
+  <p class="cr">حقوق التصميم محفوظة · <b class="ink">INFR</b><a id="dc" class="av" target="_blank" rel="noopener" aria-label="حساب INFR على ديسكورد"><img src="data:image/webp;base64,UklGRqAFAABXRUJQVlA4IJQFAABQHgCdASpwAHAAPmEokUckIiGhJJJNgIAMCWkA0u3GOfuIakq71f3uB35w8dnhjfceiT/2fNe67kJq2KX1SzT8CI8tr0X0Zhhv77azEPhx+kPjFOOyNxr7EkxPVGvmzlmncq7PuiaIBgvT1gqNR816PtV+6NyvJPIkLXueN6VKGmiFRIDETmqATw3cMWqnYaGakDLwvoT94e5Jm5RMzZGpT72kQD1PvhR3GeYUnBe5piFHpXihDOqy68xrMgMxY47Kak17UXxAxsmF+n682W8jQ8lAoIXYbI0Pm5fnape8tfidcSYLJ8Iaa57pzXfEZmOMqsCbmjjfq0z4oAD+/EqF74l8LhCJg6AvJ00oe0DVHKObdTHA8PTAYPXSlULAAdlovIqlX5ISyspgkIxgtUaBM15FU9Vrh9SDX+F43aXlsinRtvjhPOi7Kfh1+Yvt6qychOeqANpd3x2GTF3rw+2XSUTOl3HDPkSdWVi/iNPG/rtfdVL+Y2Fp9g4ivEse8tWA9WrfY9/qWRAfXS7AhKweOoW3K/0vQs1AkuqxgynMe8s6NiEutQrFAir2RmTy4yqQkx/Ns20vY8aht5AeOMg/cGg2Qd3NdmzCuj+Pq4ZnfvNdbowUKUmPdzjpPVTH0ZGLvgC6vLcb0AW+lhGy+po4mZwcVMcCBqHIlS6gQtLV4leVvtQBMAy6I3Hj/+G1fxumQaAQ2rzQtJHZ54BaGTjeA9EUxoTg+h3xT8t8BfVDrPRZqzCIAVbw9ht/BlK4tvm2fslNDoLkgxo26RskgdZROQpimAeD3F+EiGTnQ+3UjrOxCTolTGAY3bgKsgxU699n3MGt8sm28k//fGU/BtekllNqpOOhGkyKTy5W9btX1xwlWak2eP0HXDBPlx1MGp9jD6S7VFtq9mbjC+ZF8cpdF8zY/RbhYoOaUUTbCcUJA6qySGciptlOuuOFqJTrRg/Z2KEesR8hY4ZRU+509SMVdBKFtYTNnz7W6UDVnvb0bkvR7M5UfaFJhJ8x/1U5WkFWQDI9X7+Y1Y30+uFRBC8D7fTH0VAJxK68+dAItyPX3MaBLM0lO/BVmumgRNIMKpH0gotWaQmLJ+F7P5FnIuRrrVxkssEobbDBO2G+mejRkVYYP4TeqJGvQDL8nQA/trzfYACd8OUJkdtNrEw5wDa3KFfMNocH91rlVwMK1xQwNBeM2F3Y9m2s2LoHjIvPahByzyfGRMJXmcOSuJUVF5Tl4ZLhlkKlsvYG1TJNPtFepAl6Ht+7q8aQxkHbHWiZmPMWPlSNrTqUnNYUZ66r9ThUf1BGMZ6VNU7rckhxy6+OL0kOPuXK/i/ylQPHVeETdVv8r2DnpYLVHgf9FBM5WSoHTdh3LBO1vn4my7rXfBA+iwntNX7FVBI4Bac9KHiAS0jl06W61rBgWUO67HYLwpQWbdqF0ma6tSqgklKlcsmXFvO0aY3pR99qbkOnzItDwapHm3g3RdoobYXGJEBGOok1rQE+87g+zg+x95NjjokUXYlwPk3gO8kZn4lU3oorqeqFRQEi+LbbTK/dDBkq+uN/CIcryKmi4E1nsJmnhL8OCvmkflpQkHsELOmfUzU9PyDs38h503SSQHeiNJ7kTUF8RShu+enH2jOr5fYV9bBNwT/AFdYbX9N/fAzRb/gFtUQ7C+w181mRaAfr172M/kVf2LTaE6xwZl+d7eToQMgBE8LVwP9D91wGk9i/oPLB4kY9dLah4+3f1Jc9+u05I5uU1z7na/7rV6Ot5lIaIY8Nl19hlatuqwLRqt027PSz/zoo09fBl4LqabTqAAcrMqOUSXaTi8AqTSxHiVO1nHMWTTD9jdFP/dAT1etT5aESMj/Wy/JcgXRlkXCA4TubZvpcapD4gNKWwtpzMLPo0vSu5PeMAAA=" alt="INFR" width="30" height="30"></a></p>
+</footer>
+<script>
+/* ===== الإعدادات =====
+   ضع هنا رابط Webhook لقناة ديسكورد خاصة بالمشرفين لتصلهم الطلبات تلقائياً.
+   اتركه فارغاً ليظهر للمتقدم طلبه جاهزاً للنسخ وإرساله للمشرف يدوياً. */
+const WEBHOOK = "https://discord.com/api/webhooks/1583390437853634633/u-G-Dmi54MgIDKr3KwXW0-2yeo4SEDap4eFvgw3QxN-isGD4Z_prCDleEhuqzTUZlJku";
+
+// رابط حسابك على ديسكورد، يُفتح عند الضغط على صورتك في الأسفل
+const DISCORD = "https://discord.com/users/1517128172892590101";
+
+const $ = s => document.querySelector(s);
+if (DISCORD) $("#dc").href = DISCORD;
+const f = $("#f");
+const need = ["name", "fav", "fps", "prevclan", "ready", "discord"];
+const val = n => (f.elements[n].value || "").trim();
+
+const update = () => {
+  const done = need.filter(n => val(n)).length;
+  $("#cnt").textContent = `${done} / ${need.length}`;
+  $("#fill").style.transform = `scaleX(${done / need.length})`;
+  $("#prevbox").classList.toggle("on", val("prevclan") === "نعم");
+  f.querySelectorAll(".err").forEach(q => q.classList.remove("err"));
+};
+f.addEventListener("input", update);
+f.addEventListener("change", update);
+update();
+
+f.addEventListener("submit", async e => {
+  e.preventDefault();
+  const msg = $("#msg");
+  msg.textContent = "";
+  if (val("site")) return;
+
+  const miss = need.find(n => !val(n));
+  if (miss) {
+    const el = f.elements[miss];
+    const q = (el.length ? el[0] : el).closest(".q");
+    q.classList.add("err");
+    q.scrollIntoView({ behavior: "smooth", block: "center" });
+    msg.textContent = "أكمل جميع الأسئلة قبل الإرسال.";
+    return;
+  }
+
+  try {
+    if (Date.now() - (+localStorage.getItem("b3h_t") || 0) < 60000) {
+      msg.textContent = "انتظر دقيقة قبل إرسال طلب جديد.";
+      return;
+    }
+  } catch (_) {}
+
+  const id = "B3H-" + Math.random().toString(36).slice(2, 6).toUpperCase();
+  const prev = val("prevclan") === "نعم" ? "نعم — " + (val("prevtxt") || "بدون تفاصيل") : "لا";
+  const rows = [
+    ["الاسم باللعبة", val("name")],
+    ["الشخصية المفضلة", val("fav")],
+    ["الفريمات", val("fps") + " FPS"],
+    ["كان في كلان من قبل", prev],
+    ["جاهز للاختبار في ديسكورد", val("ready")],
+    ["معرّف ديسكورد", val("discord")]
+  ];
+  const text = `طلب انضمام ${id}\n` + rows.map(r => `${r[0]}: ${r[1]}`).join("\n");
+
+  const btn = f.querySelector(".go");
+  btn.disabled = true;
+  btn.firstElementChild.textContent = "جارٍ الإرسال…";
+
+  try {
+    if (WEBHOOK) {
+      const res = await fetch(WEBHOOK, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          username: "B3H · طلبات الانضمام",
+          allowed_mentions: { parse: [] },
+          embeds: [{
+            title: "طلب انضمام جديد · " + id,
+            color: 0xff4d2e,
+            fields: rows.map(r => ({ name: r[0], value: r[1].slice(0, 500), inline: false })),
+            timestamp: new Date().toISOString()
+          }]
+        })
+      });
+      if (!res.ok) throw new Error(res.status);
+    }
+    try { localStorage.setItem("b3h_t", Date.now()); } catch (_) {}
+    f.hidden = true;
+    $("#done").hidden = false;
+    $("#code").textContent = id;
+    if (!WEBHOOK) {
+      $("#fallback").hidden = false;
+      $("#out").textContent = text;
+      $("#copy").onclick = () => navigator.clipboard.writeText(text).then(() => ($("#copy").textContent = "تم النسخ"));
+    }
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  } catch (_) {
+    msg.textContent = "تعذر إرسال الطلب، حاول مرة أخرى.";
+    btn.disabled = false;
+    btn.firstElementChild.textContent = "إرسال الطلب";
+  }
+});
+</script>
+</body>
+</html>
