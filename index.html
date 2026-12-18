@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>انضم إلى B3H | طلب تقديم</title>
+<meta name="description" content="قدّم طلب انضمام إلى كلان B3H في Delta Force.">
+<meta name="theme-color" content="#08080b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Changa:wght@500;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="join.css">
+</head>
+<body>
+<header class="top"><b class="wm">B3H</b><span class="by">تصميم <b class="ink">INFR</b></span></header>
+
+<main>
+  <section class="hero">
+    <span class="live"><i></i>باب التقديم مفتوح</span>
+    <h1>انضم إلى <span>B3H</span></h1>
+    <p class="lead">أجب عن الأسئلة، يراجع المشرفون طلبك ثم يختبرونك في ديسكورد.</p>
+    <ol class="flow"><li><b>01</b>عبّئ الطلب</li><li><b>02</b>مراجعة المشرفين</li><li><b>03</b>اختبار في ديسكورد</li></ol>
+  </section>
+
+  <form id="f" class="dossier" novalidate>
+    <div class="bar"><span id="cnt">0 / 6</span><div class="track"><i id="fill"></i></div></div>
+
+    <div class="q"><span class="n">01</span>
+      <label for="name">اسمك باللعبة</label>
+      <input id="name" name="name" type="text" maxlength="40" autocomplete="off" placeholder="الاسم كما يظهر داخل اللعبة">
+    </div>
+
+    <div class="q"><span class="n">02</span>
+      <label for="fav">شخصيتك المفضلة داخل اللعبة</label>
+      <input id="fav" name="fav" type="text" maxlength="40" autocomplete="off" placeholder="اسم الشخصية">
+    </div>
+
+    <fieldset class="q"><span class="n">03</span><legend>كم فريم تلعب؟</legend>
+      <div class="tiles four">
+        <label><input type="radio" name="fps" value="30"><span><b>30</b>FPS</span></label>
+        <label><input type="radio" name="fps" value="60"><span><b>60</b>FPS</span></label>
+        <label><input type="radio" name="fps" value="90"><span><b>90</b>FPS</span></label>
+        <label><input type="radio" name="fps" value="120"><span><b>120</b>FPS</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="q"><span class="n">04</span><legend>هل كنت في كلان من قبل؟</legend>
+      <div class="tiles yn">
+        <label><input type="radio" name="prevclan" value="نعم"><span>نعم</span></label>
+        <label><input type="radio" name="prevclan" value="لا"><span>لا</span></label>
+      </div>
+      <div class="reveal" id="prevbox"><textarea name="prevtxt" rows="2" maxlength="200" placeholder="اسم الكلان السابق وسبب خروجك (اختياري)"></textarea></div>
+    </fieldset>
+
+    <fieldset class="q"><span class="n">05</span><legend>جاهز للاختبار من مشرفي الكلان في ديسكورد؟</legend>
+      <div class="tiles yn">
+        <label><input type="radio" name="ready" value="نعم، جاهز"><span>نعم، جاهز</span></label>
+        <label><input type="radio" name="ready" value="ليس الآن"><span>ليس الآن</span></label>
+      </div>
+    </fieldset>
+
+    <div class="q"><span class="n">06</span>
+      <label for="discord">معرّفك في ديسكورد</label>
+      <input id="discord" name="discord" type="text" maxlength="40" autocomplete="off" placeholder="ليتواصل معك المشرفون">
+    </div>
+
+    <input class="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="go" type="submit"><span>إرسال الطلب</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+    <p id="msg" role="alert"></p>
+  </form>
+
+  <section id="done" class="dossier doneBox" hidden>
+    <p class="kick">تم الاستلام</p>
+    <h2>وصل طلبك إلى المشرفين</h2>
+    <b id="code" class="code"></b>
+    <p class="lead">احتفظ برقم الطلب، وسيتواصل معك أحد المشرفين في ديسكورد للاختبار.</p>
+    <div id="fallback" hidden>
+      <p class="lead">انسخ طلبك وأرسله إلى مشرف الكلان في ديسكورد:</p>
+      <pre id="out"></pre>
+      <button id="copy" class="ghost" type="button">نسخ الطلب</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 كلان B3H · جميع الحقوق محفوظة</p>
+  <p>حقوق التصميم محفوظة · <b class="ink">INFR</b></p>
+</footer>
+<script src="join.js"></script>
+</body>
+</html>
